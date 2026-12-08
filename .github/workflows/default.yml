@@ -11,7 +11,7 @@ jobs:
   export:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Test geometry
         run: python3 -m unittest discover -s tests -v
       - name: Install CAD and meshing tools
@@ -23,7 +23,7 @@ jobs:
       - name: List default outputs
         run: ls -l build/default
       - name: Upload default rail
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: default-rail
           path: build/default/
